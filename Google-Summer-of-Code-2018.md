@@ -2,7 +2,7 @@
 
 FURY is a free and open source software library for scientific visualization. FURY contains many tools for visualing different scientific data like diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging. FURY is participating in GSoC this year for the first time under the umbrella of the Python Software Foundation (PSF).
 
-## How to become a part of FURY's Google Summer of Code 2019
+## How to become a part of FURY's Google Summer of Code 2018
 
 GSoC is a program the allows students to learn by contributing to an open-source project, while receiving a fellowship from Google, and mentorship from open-source software developers. For details about this year's GSoC, please refer to [this page](https://developers.google.com/open-source/gsoc/).
 
