@@ -1,2 +1,2 @@
-- Home
-- Google Summer of Code 2020
+- [Home](https://github.com/fury-gl/fury/wiki)
+- [Google Summer of Code 2020]()
