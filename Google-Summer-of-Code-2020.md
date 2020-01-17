@@ -23,10 +23,10 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
 ## Projects
 
-We currently have 5 project ideas:
+We currently have 6 project ideas:
 
 - **Project 1**: *Create new user interface widget.* (Difficulty: intermediate). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-1-create-new-user-interface-widget)
-- **Project 2**: *Improve our animation framework via glsl* (Difficulty: Advanced). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-2-improve-our-animation-framework-via-glsl)
+- **Project 2**: *Improve our animation framework via GLSL* (Difficulty: Advanced). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-2-improve-our-animation-framework-via-glsl)
 - **Project 3**: *Create the Fury showcase* (Difficulty: easy). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-3-create-the-fury-showcase)
 - **Project 4**: *Make FURY available in Jupyter* (Difficulty: Intermediate). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-4-improve-website-features-via-a-new-sphinx-extensions)
 - **Project 5**: *Bring a Physics Engine to FURY* (Difficulty: Advanced) [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-5-improve-website-features-via-a-new-sphinx-extensions)
