@@ -1,2 +1,2 @@
-home
-Google Summer of Code 2020
+- Home
+- Google Summer of Code 2020
