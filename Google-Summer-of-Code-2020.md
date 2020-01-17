@@ -88,10 +88,6 @@ We currently have 5 project ideas:
      
     Description: Fury can be use with multiple different scientific data. As you can see on our gallery, our showcaseis primilary focus in medical
 
-    <p align="center">
-        <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
-    </p>
-   
     Here are the different steps to achieve:
     - Step 1: Understand and Extend our current animation framework by fixing issues and adding new animation (Blink, Shear, waves... )
     - Step 1: Extend the framework to make it easy to combine animations.
@@ -109,10 +105,6 @@ We currently have 5 project ideas:
     animation of scientific datasets. You will have to program vertex and fragment shaders to generate different 
     effects on VTK polydata. For examples, see code [here](https://github.com/dmreagan/vtk-shaders). Here is an example 
     without shaders 
-
-    <p align="center">
-        <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
-    </p>
    
     Here are the different steps to achieve:
     - Step 1: Understand and Extend our current animation framework by fixing issues and adding new animation (Blink, Shear, waves... )
