@@ -15,8 +15,7 @@ All participants should have basic knowledge of computer graphics, scientific co
 
 However, you should be already familiar with data analysis using Python and Numpy before applying.
 
-Be happy to ask questions directly by subscribing to our [mailing list](https://mail.python.org/mailman3/lists/fury.python.org) and sending a message to fury@python.org
-
+Be happy to ask questions directly by subscribing to our [mailing list](https://mail.python.org/mailman3/lists/fury.python.org) and sending a message to fury@python.org or by [creating an issue](https://github.com/fury-gl/fury/issues/new/choose) and Select GSOC Request
 ### Advice
 
 Potential candidates should take a look at the guidelines on [how to contribute to FURY](https://github.com/fury-gl/fury/blob/master/CONTRIBUTING.rst). Making a small enhancement/bugfix/documentation fix/etc to FURY already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner friendly issues in github. You can see some of them [here](https://github.com/fury-gl/fury/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
@@ -29,7 +28,7 @@ We currently have 5 project ideas:
 - **Project 2**: *Improve our animation framework via glsl* (Difficulty: Advanced). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-2-improve-our-animation-framework-via-glsl)
 - **Project 3**: *Create the Fury showcase* (Difficulty: easy). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-3-create-the-fury-showcase)
 - **Project 4**: *Improve website features via a new sphinx extensions* (Difficulty: Intermediate). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-4-improve-website-features-via-a-new-sphinx-extensions)
-- **Project 5**: *Bring your own idea!* (Difficulty: Easy/Intermediate/Advanced) If you've got a brilliant idea you'd like to propose, please make a new issue with the 'gsoc2020' tag to discuss it!
+- **Project 5**: *Bring your own idea!* (Difficulty: Easy/Intermediate/Advanced) If you've got a brilliant idea you'd like to propose, please [make a new issue](https://github.com/fury-gl/fury/issues/new/choose) and select GSOC request to discuss it!
 
 **Notice:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
 
