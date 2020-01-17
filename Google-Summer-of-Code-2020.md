@@ -60,7 +60,7 @@ everything interactive without performance issues. Here are the different steps 
 **_Mentors_**: [Serge Koudoro](mailto:skab12@gmail.com) and [David Reagan](mailto:dmreagan@iu.edu)
 
 
-Project 2. **Improve our animation framework using glsl**
+Project 2. **Improve our animation framework using GLSL**
 -------------------------------------------------------
      
 **_Description_**: Our new visualization engine supports GLSL shading language. Join our effort to built stunning 
