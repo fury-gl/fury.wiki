@@ -43,8 +43,6 @@ Project 1. **Create new user interface widget**
                    the Galaxy [video](https://www.youtube.com/watch?v=b0ve2nHEVWw). FURY provides many visualization 
                    capabilities. However we were not happy with interactive capabilities found in existing GUIs. For this 
                    reason we built our own UI engine. No Qt! Everything is integrated in the VTK scene. This is an example of an orbital orbital menu.
-
-<p align="center"><img src="http://i.giphy.com/b0pJ7djNSIWFa.gif"></p>
     
 In this project you will extend this work and add more futuristic widgets. The motto of this project is make 
 everything interactive without performance issues. Here are the different steps to achieve:
@@ -65,8 +63,10 @@ Project 2. **Improve our animation framework using GLSL**
      
 **_Description_**: Our new visualization engine supports GLSL shading language. Join our effort to built stunning 
 animations of scientific datasets. You will have to program vertex and fragment shaders to generate different 
-effects on FURY primitives. 
-   
+effects on FURY primitives. Below, an example of fake animated sphere (look at [PR #132](https://github.com/fury-gl/fury/pull/132))
+
+<p align="center"><img src="https://user-images.githubusercontent.com/23106443/70461905-0b0f1b00-1aba-11ea-89f1-2031524108ae.png"></p>
+
 Here are the different steps to achieve:
 
 - Step 1: Understand and Extend our current animation framework by fixing issues and adding new animation effects.
@@ -113,7 +113,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python, Sphinx, Html, css, javascript
 
-**_Mentors_**: [Serge Koudoro](mailto:skab12@gmail.com)
+**_Mentors_**: [Serge Koudoro](mailto:skab12@gmail.com), [David Reagan](mailto:dmreagan@iu.edu)
 
 
 Project 5. **Bring a Physics Engine to FURY**
