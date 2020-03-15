@@ -84,7 +84,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: GLSL, Python, OpenGL and VTK
 
-**_Mentors_**: [Javier Guaje](mailto:guaje@iu.edu), [Serge Koudoro](mailto:skab12@gmail.com)
+**_Mentors_**: [Javier Guaje](mailto:jrguajeg@iu.edu), [Serge Koudoro](mailto:skab12@gmail.com)
 
 
 Project 3. **Create the FURY showcase**
@@ -103,7 +103,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python, VTK, curiosity, creativity
 
-**_Mentors_**: [David Reagan](mailto:dmreagan@iu.edu), [Javier Guaje](mailto:guaje@iu.edu), 
+**_Mentors_**: [David Reagan](mailto:dmreagan@iu.edu), [Javier Guaje](mailto:jrguajeg@iu.edu), 
 
 Project 4. **Make FURY available in Jupyter**
 -------------------------------------------------------------------
