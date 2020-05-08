@@ -15,7 +15,7 @@ All participants should have basic knowledge of computer graphics, scientific co
 
 However, you should be already familiar with data analysis using Python and Numpy before applying.
 
-Be happy to ask questions directly by subscribing to our [mailing list](https://mail.python.org/mailman3/lists/fury.python.org) and sending a message to fury@python.org or by [creating an issue](https://github.com/fury-gl/fury/issues/new/choose) and Select GSOC Request or by [joining our slack channel.](https://join.slack.com/t/fury-gl/shared_invite/enQtNzE1NTk2Mzc3OTQyLTQyNDZiNTUxNWUyZjFmMzZlNDUxZDQ0MzllYjUyYTY1MjFhMmQyYmI3NjJkYzc3YTMwNmRjOWIzMDBjNTYzMDU)
+Be happy to ask questions directly by subscribing to our [mailing list](https://mail.python.org/mailman3/lists/fury.python.org) and sending a message to fury@python.org or by [creating an issue](https://github.com/fury-gl/fury/issues/new/choose) and Select GSOC Request or by [joining our discord community.](https://discord.gg/aXRZmmM)
 
 ### Getting Started
 
