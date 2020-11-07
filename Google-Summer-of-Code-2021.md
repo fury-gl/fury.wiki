@@ -33,9 +33,9 @@ This a requirement from the PSF; it can help you get some idea how things would 
 
 We currently have 4 project ideas:
 
-- **Project 1**: *Create new user interface widget.* (Difficulty: intermediate). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-1-create-new-user-interface-widget)
-- **Project 2**: *Add new shader effects* (Difficulty: Advanced). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-2-improve-our-animation-framework-via-glsl)
-- **Project 3**: *Bring a Physics Engine to FURY* (Difficulty: Advanced) [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020#project-3-bring-a-physics-engine-to-fury)
+- **Project 1**: *Create new user interface widget.* (Difficulty: intermediate). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021#project-1-create-new-user-interface-widget)
+- **Project 2**: *Add new shader effects* (Difficulty: Advanced). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021#project-2-add-new-shader-effects)
+- **Project 3**: *Bring a Physics Engine to FURY* (Difficulty: Advanced) [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021#project-3-bring-new-physics-simulations-to-fury)
 - **Project 4**: *Bring your own idea!* (Difficulty: Easy/Intermediate/Advanced) If you've got a brilliant idea you'd like to propose, please [make a new issue](https://github.com/fury-gl/fury/issues/new/choose) and select GSOC request to discuss it!
 
 **Notice:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
@@ -85,7 +85,7 @@ Here are the different steps to achieve:
 **_Potential Mentors_**: TBD
 
 
-Project 3. **Bring New Physics Simulation to FURY**
+Project 3. **Bring New Physics Simulations to FURY**
 -------------------------------------------------------------------
      
 **_Description_**: FURY has an optional physics engine available. The student will need to understand PyBullet and build a realistic simulation that uses the engine to simulate physics but use FURY to do the visualization. 
