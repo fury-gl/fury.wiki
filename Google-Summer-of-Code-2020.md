@@ -62,8 +62,7 @@ everything interactive without performance issues. Here are the different steps 
 
 **_Skills required_**: Python, OpenGL and VTK
 
-**_Potential Mentors_**: [Serge Koudoro](mailto:skab12@gmail.com) and [David Reagan](mailto:dmreagan@iu.edu)
-
+**_Potential Mentors_**: Serge Koudoro and David Reagan
 
 Project 2. **Improve our animation framework using GLSL**
 -------------------------------------------------------
@@ -84,7 +83,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: GLSL, Python, OpenGL and VTK
 
-**_Potential Mentors_**: [Javier Guaje](mailto:jrguajeg@iu.edu), [Serge Koudoro](mailto:skab12@gmail.com)
+**_Potential Mentors_**: Javier Guaje, Serge Koudoro
 
 
 Project 3. **Create the FURY showcase**
@@ -103,7 +102,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python, VTK, curiosity, creativity
 
-**_Potential Mentors_**: [David Reagan](mailto:dmreagan@iu.edu), [Javier Guaje](mailto:jrguajeg@iu.edu), 
+**_Potential Mentors_**: David Reagan, Javier Guaje 
 
 Project 4. **Make FURY available in Jupyter**
 -------------------------------------------------------------------
@@ -120,7 +119,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python, Sphinx, Html, css, javascript
 
-**_Potential Mentors_**: [Serge Koudoro](mailto:skab12@gmail.com), [David Reagan](mailto:dmreagan@iu.edu)
+**_Potential Mentors_**: Serge Koudoro, David Reagan
 
 
 Project 5. **Bring a Physics Engine to FURY**
@@ -138,4 +137,4 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python, PyBullet, FURY
 
-**_Potential Mentors_**: [Serge Koudoro](mailto:skab12@gmail.com)
+**_Potential Mentors_**: Serge Koudoro
