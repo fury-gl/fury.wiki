@@ -39,6 +39,7 @@ We currently have 4 project ideas:
 - **Project 4**: *Bring your own idea!* (Difficulty: Easy/Intermediate/Advanced) If you've got a brilliant idea you'd like to propose, please [make a new issue](https://github.com/fury-gl/fury/issues/new/choose) and select GSOC request to discuss it!
 
 **Notice:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
+If you have any questions, [join our discord community](https://discord.gg/aXRZmmM) and ask them to our GSOC channel. Also, you can contact mentors via discord.
 
 <h1 align="center"><u>Projects in Details:</u></h1> 
 
