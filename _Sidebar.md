@@ -1,2 +1,3 @@
 - [Home](https://github.com/fury-gl/fury/wiki)
 - [Google Summer of Code 2020](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020)
+- [Google Summer of Code 2021](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021)
