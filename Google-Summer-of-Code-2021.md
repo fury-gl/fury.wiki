@@ -15,7 +15,7 @@ All participants should have basic knowledge of computer graphics, scientific co
 
 However, you should be already familiar with data analysis using Python and Numpy before applying.
 
-Be happy to ask questions directly by subscribing to our [mailing list](https://mail.python.org/mailman3/lists/fury.python.org) and sending a message to fury@python.org or by [creating an issue](https://github.com/fury-gl/fury/issues/new/choose) and Select GSOC Request or by [joining our discord community.](https://discord.gg/aXRZmmM)
+Be happy to ask questions directly by subscribing to our [mailing list](https://mail.python.org/mailman3/lists/fury.python.org) and sending a message to fury@python.org or by [opening a discussion](https://github.com/fury-gl/fury/discussions/new) and Select GSOC Request or by [joining our discord community.](https://discord.gg/aXRZmmM)
 
 ### Getting Started
 
@@ -27,7 +27,7 @@ Potential candidates should follow all these steps before applying for the GSoC:
 4. Figure out how to run a single test! Running one test instead of all of them will speed up your workflow when you are writing your tests! (hint, it's in the contributing docs!)
 5. Make your first contribution to FURY !!! Making a small enhancement/bugfix/documentation fix/etc to FURY is really important! It shows your understanding of the library and your Github knowledge. The fix does not need to be related to your proposal. We have and will continue adding some beginner-friendly issues in Github. You can see some of them [here](https://github.com/fury-gl/fury/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
-This a requirement from the PSF; it can help you get some idea how things would work during the GSoC.  
+This a requirement from the PSF; it can help you get some idea of how things would work during the GSoC.  
 
 
 <h1 align="center"><u>Project Ideas (6) </u></h1> 
