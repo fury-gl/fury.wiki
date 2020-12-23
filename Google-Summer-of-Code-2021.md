@@ -29,19 +29,15 @@ Potential candidates should follow all these steps before applying for the GSoC:
 
 This a requirement from the PSF; it can help you get some idea how things would work during the GSoC.  
 
-## Projects
 
-We currently have 4 project ideas:
-
-- **Project 1**: *Create new user interface widget.* (Difficulty: intermediate). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021#project-1-create-new-user-interface-widget)
-- **Project 2**: *Add new shader effects* (Difficulty: Advanced). [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021#project-2-add-new-shader-effects)
-- **Project 3**: *Bring a Physics Engine to FURY* (Difficulty: Advanced) [More information here](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021#project-3-bring-new-physics-simulations-to-fury)
-- **Project 4**: *Bring your own idea!* (Difficulty: Easy/Intermediate/Advanced) If you've got a brilliant idea you'd like to propose, please [make a new issue](https://github.com/fury-gl/fury/issues/new/choose) and select GSOC request to discuss it!
+<h1 align="center"><u>Project Ideas (6) </u></h1> 
 
 **Notice:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
-If you have any questions, [join our discord community](https://discord.gg/aXRZmmM) and ask them to our GSOC channel. Also, you can contact mentors via discord.
 
-<h1 align="center"><u>Projects in Details:</u></h1> 
+If you have any questions or if you want to contact a mentor:
+
+- [open a new discussion](https://github.com/fury-gl/fury/discussions/new) with GSOC as a category.
+- [join our discord community](https://discord.gg/aXRZmmM) and ask them to our GSOC channel.
 
 Project 1. **Molecular Surface and Ribbon Representations for Proteins**
 ------------------------------------------------------------------------
@@ -131,7 +127,7 @@ Here are the different steps to achieve:
 **_Potential Mentors_**: TBD (Serge Koudoro, Javier Guaje)
 
 
-Project 6. **Bring New Physics Simulations to FURY**
+Project 5. **Bring New Physics Simulations and Robotics to FURY**
 -------------------------------------------------------------------
      
 **_Description_**: FURY has an optional physics engine available. The student will need to understand PyBullet and build a realistic simulation that uses the engine to simulate physics but use FURY to do the visualization. 
@@ -145,5 +141,17 @@ Here are the different steps to achieve:
 **_Difficulty_**: Advanced
 
 **_Skills required_**: Python, PyBullet, FURY, Love of physics
+
+**_Potential Mentors_**: TBD
+
+
+Project 6: **Bring your own idea!**
+-----------------------------------
+
+**_Description_**: If you've got a brilliant idea you'd like to propose, please, [open a new discussion](https://github.com/fury-gl/fury/discussions/new) with GSOC as a category to discuss it!
+
+**_Difficulty_**: Easy/Intermediate/Advanced
+
+**_Skills required_**: Python, 3D Visualization
 
 **_Potential Mentors_**: TBD
