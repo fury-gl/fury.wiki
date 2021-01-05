@@ -30,7 +30,7 @@ Potential candidates should follow all these steps before applying for the GSoC:
 This a requirement from the PSF; it can help you get some idea of how things would work during the GSoC.  
 
 
-<h1 align="center"><u>Project Ideas (6) </u></h1> 
+<h1 align="center"><u>Project Ideas (7) </u></h1> 
 
 **Notice:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
 
@@ -47,6 +47,7 @@ Project 1. **Molecular Surface and Ribbon Representations for Proteins**
 The structure of proteins is the amino acid composition. Understanding the properties and conformations of proteins requires the determination of their 3D structure. Among 3D molecular representations that depict protein structures, ribbon and molecular surface models are very popular. Ribbon model of protein presents the visual basics of a molecular structure (twist, fold, and unfold). Molecular surface representation of protein helps us in analyzing protein folding and predicting protein-ligand and protein-protein interactions. 
 The students will be able to implement protein ribbon and molecular surface models in FURY. This is a great opportunity for students who are interested in both biology and coding to visualize the 3D structure of proteins and become members and contributors to the FURY community.
 
+<p align="center"><img width=25% src="https://raw.githubusercontent.com/fury-gl/fury-communication-assets/main/molecular_surface.gif"><img width=26.35% src="https://raw.githubusercontent.com/fury-gl/fury-communication-assets/main/molecular_ribbons.gif"></p>
 
 Here are the different steps to achieve:
 
@@ -126,8 +127,25 @@ Here are the different steps to achieve:
 
 **_Potential Mentors_**: TBD (Serge Koudoro, Javier Guaje)
 
+Project 5. **Physically Based Rendering (PBR)**
+-------------------------------------------------------------------
+     
+**_Description_**: Photorealistic rendering is the key to improve the scientific visualization field. The student will need to understand the Physically Based Rendering concept and have some notion of GLSL to allow FURY to use this feature in its visualization engine. 
+   
+Here are the different steps to achieve:
 
-Project 5. **Bring New Physics Simulations and Robotics to FURY**
+- Step 1: Study and list all PBR models.
+- Step 2: Smooth integration of PBR model already available in VTK to FURY.
+- Step 3: Develop a new PBR model.
+- Step 4: Test and validate this model. 
+    
+**_Difficulty_**: Advanced
+
+**_Skills required_**: Python, PyBullet, FURY, Love of physics
+
+**_Potential Mentors_**: TBD
+
+Project 6. **Bring New Physics Simulations and Robotics to FURY**
 -------------------------------------------------------------------
      
 **_Description_**: FURY has an optional physics engine available. The student will need to understand PyBullet and build a realistic simulation that uses the engine to simulate physics but use FURY to do the visualization. 
@@ -145,7 +163,7 @@ Here are the different steps to achieve:
 **_Potential Mentors_**: TBD
 
 
-Project 6: **Bring your own idea!**
+Project 7: **Bring your own idea!**
 -----------------------------------
 
 **_Description_**: If you've got a brilliant idea you'd like to propose, please, [open a new discussion](https://github.com/fury-gl/fury/discussions/new) with GSOC as a category to discuss it!
