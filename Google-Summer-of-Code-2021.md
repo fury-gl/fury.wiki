@@ -141,9 +141,10 @@ Here are the different steps to achieve:
     
 **_Difficulty_**: Advanced
 
-**_Skills required_**: Python, PyBullet, FURY, Love of physics
+**_Skills required_**: Python, VTK, FURY, Love of opengl
 
-**_Potential Mentors_**: TBD
+**_Potential Mentors_**: TBD (Eleftherios Garyfallidis, Serge Koudoro, Javier Guaje)
+
 
 Project 6. **Bring New Physics Simulations and Robotics to FURY**
 -------------------------------------------------------------------
