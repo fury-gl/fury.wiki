@@ -104,7 +104,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python and VTK
 
-**_Potential Mentors_**: TBD (Serge Koudoro, Nasim Anousheh)
+**_Potential Mentors_**: TBD (Serge Koudoro, Nasim Anousheh, Soham Biswas)
 
 
 Project 4. **Add new shader effects**
@@ -161,7 +161,7 @@ Here are the different steps to achieve:
 
 **_Skills required_**: Python, PyBullet, FURY, Love of physics
 
-**_Potential Mentors_**: TBD
+**_Potential Mentors_**: TBD (Soham Biswas)
 
 
 Project 7: **Bring your own idea!**
