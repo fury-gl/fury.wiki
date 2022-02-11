@@ -61,7 +61,7 @@ Here are the different steps to achieve:
     
 **_Difficulty_**: Intermediate
 
-**_Skills required_**: Python
+**_Skills required_**: Python, blender, 3D model
 
 ** Time: Full Time
 
