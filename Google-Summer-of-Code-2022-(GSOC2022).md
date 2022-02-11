@@ -50,7 +50,8 @@ Project 1. **GTLF Integration**
 glTF (GL Transmission Format) is a 3D file format that stores 3D model information in JSON format. The use of JSON minimizes both the size of 3D assets and the runtime processing needed to unpack and use those assets. It was adopted for the efficient transmission and loading of 3D scenes and models by applications. The file format specifications for glTF 2.0 are available [online](https://github.com/KhronosGroup/glTF/tree/main/specification/2.0) for reference. 
 The candidate will be able to implement a smooth integration of this file format in FURY. The candidate will provide to the user an easy interaction with this file format to load/save/animate/replace effects and textures of the scene / 3D object. This is a great opportunity for candidates who are interested in the 3D models to become members and contributors to the FURY community.
 
-<p align="center"><img width=25% src=""></p>
+<p align="center"><img width=25% src="https://github.com/KhronosGroup/glTF-Sample-Models/raw/master/2.0/AnimatedMorphSphere/screenshot/screenshot.gif"><img width=25% src="https://github.com/KhronosGroup/glTF-Sample-Models/raw/master/2.0/MultiUVTest/screenshot/screenshot.jpg"><img width=25% src="https://github.com/KhronosGroup/glTF-Sample-Models/raw/master/2.0/IridescentDishWithOlives/screenshot/screenshot.jpg">
+</p>
 
 Here are the different steps to achieve:
 
