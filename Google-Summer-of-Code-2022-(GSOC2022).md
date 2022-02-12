@@ -62,10 +62,69 @@ Here are the different steps to achieve:
     
 **_Difficulty_**: Intermediate
 
-**_Skills required_**: Python, blender, 3D model
+**_Skills Required_**: Python, blender, 3D model
 
-** Time: Full Time
+**_Time_**: Full Time
 
 **_Potential Mentors_**:  (Serge Koudoro, TBD)
+
+
+Project 2. **Keyframe animations in FURY**
+------------------------------------------------------------------------
+
+**Description**
+
+Keyframe animation is a way to produce smooth animations by interpolating a scene based on a few key still states of objects. Such a technique have been used to quickly produce 2D and 3D animations of objects and to control the movement of the camera. It has also become popular in scripted game cutscenes and to produce simple animations for the web.
+
+In this project, the student will develop a keyframe animation system for FURY. Such a system should have a public API with functionality to:
+- play, pause and rewind a timeline;
+- add and remove keyframes at a specific time for transformations of objects (or the camera) such as translation, scale, rotation, color, opacity, and other properties;
+- linear and non-linear (eg. spline-based) interpolation;
+- rotation interpolation based on quarternions and SLERP
+
+The proposed system must get its inspirations from the web-animations API.
+
+Expected steps for the project:
+
+- Step 1: Understand how FURY works
+- Step 2: Implement a basic timeline of events and keyframes, initially with linear interpolation
+- Step 3: Implement the capabilities to play, pause and rewind the timeline
+- Step 4: Allow the creation and removal of actors from the scene according to the keyframes
+- Step 5: Implement non-linear interpolations, such as splines, bezier curves and/or ease-in/ease-out time transforms
+- Step 6: Implement quaternion-based interpolation (SLERP)
+- Step 7: Allow camera to be interpolated by the keyframe system
+- Step 8: Tune the implementation for speed, preferentially using GLSL languate.
+- Step 9 (Optional): Allow the definition (and visualization) of motion paths, such as those available in 3D editing tools (e.g., After Effects and Cinema4D)
+
+Along the development process, the student will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Medium-Advanced
+
+**_Time_**: fulltime project
+
+**_Skills Required_**: Python, FURY, Shader Language (preferentially: GLSL)
+
+**_Potential Mentors_**: Filipi N. Silva, TBD
+
+**_Related references and links_**:
+
+Web-animation:
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API
+
+After-effects interpolations:
+- https://www.schoolofmotion.com/blog/after-effects-keyframe-types
+
+Implementing keyframe animations partially in shaders:
+- https://www.khronos.org/opengl/wiki/Keyframe_Animation
+- https://github.com/gszauer/GameAnimationProgramming
+
+Example keyframe animation:
+
+- https://www.youtube.com/watch?v=aoS14-xFfWg
+
+SLERP:
+- https://en.wikipedia.org/wiki/Slerp
+- https://www.3dgep.com/understanding-quaternions/#more-1815
+
 
 
