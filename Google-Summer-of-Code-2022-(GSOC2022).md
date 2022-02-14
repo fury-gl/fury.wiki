@@ -133,11 +133,11 @@ Project 3. **Enable Global Illumination in FURY**
 
 **Description**
 
-FURY includes Physically-Based Rendering methods for showing materials as similar as possible to real actual objects. We are currently support spotlights or image-based lighting (IBL) also known as skyboxes but we do not support global illumination. Global illumination allows to reflections between objects of the same scene. See the example below.
+FURY includes Physically-Based Rendering methods for showing materials as similar as possible to real actual objects. We are currently support spotlights or image-based lighting (IBL) also known as skyboxes but we do not support global illumination. Global illumination allows reflections between objects of the same scene. See the example below.
 
 ![](https://media.giphy.com/media/xT8qBukJmGbX4T45sk/giphy-downsized-large.gif)
 
-In addition to allowing for global illumination you will have to support soft and hard shadows. Soft shadows allow for a larger light source than point sources.
+In addition to allowing for global illumination you will have to support soft and hard shadows. Soft shadows allow for a larger light source than point sources. Hard shadows are usually the default that will be used with spotlights.
 
 Along the development process, the student will produce tests and documentation for the resulting code and API.
 
