@@ -128,3 +128,27 @@ SLERP:
 
 
 
+Project 3. **Enable Global Illumination in FURY**
+------------------------------------------------------------------------
+
+**Description**
+
+FURY includes Physically-Based Rendering methods for showing materials as similar as possible to real actual objects. We are currently support spotlights or image-based lighting (IBL) also known as skyboxes but we do not support global illumination. Global illumination allows to reflections between objects of the same scene. See the example below.
+
+![](https://media.giphy.com/media/xT8qBukJmGbX4T45sk/giphy-downsized-large.gif)
+
+In addition to allowing for global illumination you will have to support soft and hard shadows. Soft shadows allow for a larger light source than point sources.
+
+Along the development process, the student will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Advanced
+
+**_Time_**: Full-time project
+
+**_Skills Required_**: Excellent knowledge of Shading Languages and GLSL. Good knowledge of Computer Graphics. 
+
+**_Potential Mentors_**: Eleftherios Garyfallidis, Javier Guaje.
+
+**_Related references and links_**:
+
+TBA
