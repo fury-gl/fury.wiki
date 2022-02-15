@@ -152,3 +152,24 @@ Along the development process, the student will produce tests and documentation 
 **_Related references and links_**:
 
 TBA
+
+
+Project 4. **Improve UI elements for drawing  geometry**
+------------------------------------------------------------------------
+
+Description: The students will be able to implement visualization technologies for drawing different geometric shapes, selecting an object and rotating or resizing it and converting the 2D coordinates into 3D coordinates. These visualization techniques are very helpful to science education at all levels.  This is a great opportunity for students who are interested in UI Elements and coding to improve their visualization techniques and become members and contributors to the FURY community. 
+
+Project steps:
+Step 1: Draw 2D geometrical shapes, resize them interactively.
+Step 2: Select and move an object.
+Step 3: Convert  2D coordinates into 3D models.
+Step 4: Create tutorials explaining how the UI element works.
+
+
+
+Difficulty: Novice
+Skills required: Python, Algorithms, Numpy
+Potential Mentors: TBD (Nasim Anousheh, Eleftherios Garyfallidis).
+Please before starting developing study existing UI elements here:
+https://fury.gl/latest/auto_tutorials/02_ui/viz_ui.html#sphx-glr-auto-tutorials-02-ui-viz-ui-py
+ 
