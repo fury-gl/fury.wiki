@@ -154,7 +154,7 @@ Along the development process, the student will produce tests and documentation 
 TBA
 
 
-Project 4. **Improve UI elements for drawing  geometry**
+Project 4. **Improve UI elements for drawing geometrical shapes**
 ------------------------------------------------------------------------
 
 Description: The students will be able to implement visualization technologies for drawing different geometric shapes, selecting an object and rotating or resizing it and converting the 2D coordinates into 3D coordinates. These visualization techniques are very helpful to science education at all levels.  This is a great opportunity for students who are interested in UI Elements and coding to improve their visualization techniques and become members and contributors to the FURY community. 
