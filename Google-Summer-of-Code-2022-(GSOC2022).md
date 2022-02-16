@@ -205,6 +205,9 @@ Project 5. **Improve UI elements for drawing geometrical shapes**
 
 The students will be able to implement visualization technologies for drawing different geometric shapes, selecting an object and rotating or resizing it and converting the 2D coordinates into 3D coordinates. These visualization techniques are very helpful to science education at all levels.  This is a great opportunity for students who are interested in UI Elements and coding to improve their visualization techniques and become members and contributors to the FURY community. 
 
+<p align="center"><img width=40% src="https://github.com/fury-gl/fury-communication-assets/raw/main/draw_erase.gif"><img width=40% src="https://github.com/fury-gl/fury-communication-assets/raw/main/geometry_shape.gif">
+</p>
+
 **_Project Steps_**:
 
  - Step 1: Draw 2D geometrical shapes, resize them interactively.
