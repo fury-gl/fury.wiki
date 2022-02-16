@@ -137,6 +137,9 @@ Project 3. **Tessellated-like actors**
 
 Tessellation shaders (TS) were added to OpenGL since the 4th version with the purpose of providing improved dynamic subdivision of vertex sets into smaller primitives [1]. In real-time graphics, these shaders could be used to add and/or subtract details dynamically from a 3D polygon mesh and its silhouette edges based on control parameters such as camera distance [2, 3, 4]. Although the capabilities of the TS have a huge potential for real-time scientific visualization the rendering pipeline [5] supported by VTK does not provide access to them [6]. Fortunately, there is another type of shader in the rendering pipeline supported by VTK with the potential to achieve similar effects. That is the geometry shader (GS), which is an optional step between the vertex shader (VS) and the fragment shader (FS) [7]. The main purpose of the GS is to expand or compress geometries based on the vertex passed from the VS [7]. Even if the TS and GS might seem to serve the same purposes, the truth is that TS were designed for massive dynamic polygon amplification, whereas GS were designed for per-primitive operations and coincidentally this includes small and fixed amplification operations [8]. This makes GS a suitable option to perform such operations in some FURY actors.
 
+<p align="center"><img width=40% src="https://thumbs.gfycat.com/InfatuatedUnevenBasilisk-size_restricted.gif"><img width=40% src="https://64.media.tumblr.com/8293466c334bc7231775d8d47aa1609d/tumblr_p5kwsycE781qio469o1_400.gif">
+</p>
+
 In this project, the student will add geometry shaders programs to the peak, billboard, and box actors to dynamically expand or compress the underlying geometry based on camera properties.
 
 **_Project Steps_**:
