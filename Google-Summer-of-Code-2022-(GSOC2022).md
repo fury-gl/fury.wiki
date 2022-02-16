@@ -72,7 +72,7 @@ Here are the different steps to achieve:
 Project 2. **Keyframe animations in FURY**
 ------------------------------------------------------------------------
 
-**Description**
+**_Description_**:
 
 Keyframe animation is a way to produce smooth animations by interpolating a scene based on a few key still states of objects. Such a technique have been used to quickly produce 2D and 3D animations of objects and to control the movement of the camera. It has also become popular in scripted game cutscenes and to produce simple animations for the web.
 
@@ -127,11 +127,49 @@ SLERP:
 - https://www.3dgep.com/understanding-quaternions/#more-1815
 
 
-
-Project 3. **Enable Global Illumination in FURY**
+Project 3. **Tessellated-like actors**
 ------------------------------------------------------------------------
 
-**Description**
+**_Description_**:
+
+Tessellation shaders (TS) were added to OpenGL since the 4th version with the purpose of providing improved dynamic subdivision of vertex sets into smaller primitives [1]. In real-time graphics, these shaders could be used to add and/or subtract details dynamically from a 3D polygon mesh and its silhouette edges based on control parameters such as camera distance [2, 3, 4]. Although the capabilities of the TS have a huge potential for real-time scientific visualization the rendering pipeline [5] supported by VTK does not provide access to them [6]. Fortunately, there is another type of shader in the rendering pipeline supported by VTK with the potential to achieve similar effects. That is the geometry shader (GS), which is an optional step between the vertex shader (VS) and the fragment shader (FS) [7]. The main purpose of the GS is to expand or compress geometries based on the vertex passed from the VS [7]. Even if the TS and GS might seem to serve the same purposes, the truth is that TS were designed for massive dynamic polygon amplification, whereas GS were designed for per-primitive operations and coincidentally this includes small and fixed amplification operations [8]. This makes GS a suitable option to perform such operations in some FURY actors.
+
+In this project, the student will add geometry shaders programs to the peak, billboard, and box actors to dynamically expand or compress the underlying geometry based on camera properties.
+
+**_Project Steps_**:
+
+ - Step 1: Understand how FURY works (FURY’s pipeline, shading, peak representation, billboard/impostor actors, and box actor).
+ - Step 2: Get familiar with the Rendering Pipeline and its implementation in VTK and FURY.
+ - Step 3: Improve the creation of peaks by using geometry shaders.
+ - Step 4: Implement a geometry shader to dynamically expand and compress peaks based on camera properties.
+ - Step 5: Implement a geometry shader to dynamically expand and compress FURY’s billboards and boxes based on camera properties.
+ - Step 6: Implement a common API to control the interaction based on camera properties.
+
+Along the development process, the student will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Intermediate-Advanced
+
+**_Time_**: Part-time
+
+**_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (preferentially: GLSL)
+
+**_Potential Mentors_**: Javier Guaje and Filipi N. Silva
+
+**_Related References and Links_**:
+ 1. Tessellation shaders documentation ([link](https://www.khronos.org/opengl/wiki/Tessellation)).
+ 2. Showcase of tessellation shaders in Pixar’s Presto with OpenSubdiv ([link](https://youtu.be/hnFSVx7NhmM?t=518)).
+ 3. OpenSubdiv documentation. See comparison between subdivision and tessellation ([link](https://graphics.pixar.com/opensubdiv/docs/subdivision_surfaces.html)).
+ 4. Subdivision paper ([link](https://graphics.pixar.com/library/Geri/paper.pdf)).
+ 5. The rendering pipeline ([link](https://www.khronos.org/opengl/wiki/Rendering_Pipeline_Overview)).
+ 6. Tessellation shaders in VTK ([link](https://discourse.vtk.org/t/use-of-tessellation-shader-in-vtk/1181)).
+ 7. Geometry shaders documentation ([link](https://www.khronos.org/opengl/wiki/Geometry_Shader)).
+ 8. History of hardware tessellation ([link](https://www.rastergrid.com/blog/2010/09/history-of-hardware-tessellation/)).
+
+
+Project 4. **Enable Global Illumination in FURY**
+------------------------------------------------------------------------
+
+**_Description_**:
 
 FURY includes Physically-Based Rendering methods for showing materials as similar as possible to real actual objects. We are currently support spotlights or image-based lighting (IBL) also known as skyboxes but we do not support global illumination. Global illumination allows reflections between objects of the same scene. See the example below.
 
@@ -154,22 +192,25 @@ Along the development process, the student will produce tests and documentation 
 TBA
 
 
-Project 4. **Improve UI elements for drawing geometrical shapes**
+Project 5. **Improve UI elements for drawing geometrical shapes**
 ------------------------------------------------------------------------
 
-Description: The students will be able to implement visualization technologies for drawing different geometric shapes, selecting an object and rotating or resizing it and converting the 2D coordinates into 3D coordinates. These visualization techniques are very helpful to science education at all levels.  This is a great opportunity for students who are interested in UI Elements and coding to improve their visualization techniques and become members and contributors to the FURY community. 
+**_Description_**:
 
-Project steps:
-Step 1: Draw 2D geometrical shapes, resize them interactively.
-Step 2: Select and move an object.
-Step 3: Convert  2D coordinates into 3D models.
-Step 4: Create tutorials explaining how the UI element works.
+The students will be able to implement visualization technologies for drawing different geometric shapes, selecting an object and rotating or resizing it and converting the 2D coordinates into 3D coordinates. These visualization techniques are very helpful to science education at all levels.  This is a great opportunity for students who are interested in UI Elements and coding to improve their visualization techniques and become members and contributors to the FURY community. 
 
+**_Project Steps_**:
 
+ - Step 1: Draw 2D geometrical shapes, resize them interactively.
+ - Step 2: Select and move an object.
+ - Step 3: Convert  2D coordinates into 3D models.
+ - Step 4: Create tutorials explaining how the UI element works.
 
-Difficulty: Novice
-Skills required: Python, Algorithms, Numpy
-Potential Mentors: TBD (Nasim Anousheh, Eleftherios Garyfallidis).
+**_Difficulty_**: Beginner
+
+**_Skills Required_**: Python, Algorithms, Numpy
+
+**_Potential Mentors_**: TBD (Nasim Anousheh, Eleftherios Garyfallidis).
 Please before starting developing study existing UI elements here:
 https://fury.gl/latest/auto_tutorials/02_ui/viz_ui.html#sphx-glr-auto-tutorials-02-ui-viz-ui-py
  
