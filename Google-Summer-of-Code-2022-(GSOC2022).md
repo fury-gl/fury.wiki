@@ -84,6 +84,9 @@ In this project, the student will develop a keyframe animation system for FURY. 
 
 The proposed system must get its inspirations from the web-animations API.
 
+<p align="center"><img width=25% src="https://github.com/fury-gl/fury-communication-assets/raw/main/keyframe_example.gif"></p>
+
+
 Expected steps for the project:
 
 - Step 1: Understand how FURY works
@@ -149,7 +152,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Difficulty_**: Intermediate-Advanced
 
-**_Time_**: Part-time
+**_Time_**: Part-time / Full-Time
 
 **_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (preferentially: GLSL)
 
@@ -206,11 +209,15 @@ The students will be able to implement visualization technologies for drawing di
  - Step 3: Convert  2D coordinates into 3D models.
  - Step 4: Create tutorials explaining how the UI element works.
 
-**_Difficulty_**: Beginner
+**_Difficulty_**: Intermediate
+
+**_Time_**: Half-Time / Full-time project
 
 **_Skills Required_**: Python, Algorithms, Numpy
 
 **_Potential Mentors_**: TBD (Nasim Anousheh, Eleftherios Garyfallidis).
+
 Please before starting developing study existing UI elements here:
+
 https://fury.gl/latest/auto_tutorials/02_ui/viz_ui.html#sphx-glr-auto-tutorials-02-ui-viz-ui-py
  
