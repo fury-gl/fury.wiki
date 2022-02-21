@@ -64,7 +64,7 @@ Here are the different steps to achieve:
 
 **_Skills Required_**: Python, blender, 3D model
 
-**_Time_**: Full Time
+**_Project Length_**: Full-Time (350 hours)
 
 **_Potential Mentors_**:  (Serge Koudoro, TBD)
 
@@ -103,7 +103,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Difficulty_**: Medium-Advanced
 
-**_Time_**: fulltime project
+**_Project Length_**: full-time project (350 hours)
 
 **_Skills Required_**: Python, FURY, Shader Language (preferentially: GLSL)
 
@@ -155,7 +155,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Difficulty_**: Intermediate-Advanced
 
-**_Time_**: Part-time / Full-Time
+**_Project Length_**: Part-time (175 hours)  or Full-Time (350 hours)
 
 **_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (preferentially: GLSL)
 
@@ -187,7 +187,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Difficulty_**: Advanced
 
-**_Time_**: Full-time project
+**_Project Length_**: Full-time project (350hours)
 
 **_Skills Required_**: Excellent knowledge of Shading Languages and GLSL. Good knowledge of Computer Graphics. 
 
@@ -217,7 +217,7 @@ The students will be able to implement visualization technologies for drawing di
 
 **_Difficulty_**: Intermediate
 
-**_Time_**: Half-Time / Full-time project
+**_Project Length_**: Half-Time (175 hours) or Full-time project (350 hours)
 
 **_Skills Required_**: Python, Algorithms, Numpy
 
