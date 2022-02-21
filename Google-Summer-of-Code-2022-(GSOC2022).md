@@ -217,7 +217,7 @@ The students will be able to implement visualization technologies for drawing di
 
 **_Difficulty_**: Intermediate
 
-**_Project Length_**: Half-Time (175 hours) or Full-time project (350 hours)
+**_Project Length_**: Part-Time (175 hours) or Full-time project (350 hours)
 
 **_Skills Required_**: Python, Algorithms, Numpy
 
