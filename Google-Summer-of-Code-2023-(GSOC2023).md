@@ -35,7 +35,7 @@ This is a requirement from the PSF; it can help you get some idea of how things 
 
 <h1 align="center"><u>Project Ideas (2) </u></h1> 
 
-**Notice 1:** More project ideas might appears **Stay tuned!**
+**Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
 **Notice 2:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
 
