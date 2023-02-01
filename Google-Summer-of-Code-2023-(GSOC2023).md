@@ -112,6 +112,6 @@ Along the development process, the student will produce tests and documentation 
 
 TBA
 
-Project 3. **More Project to come**
+Project 3. **More Projects to come**
 ------------------------------------------------------------------------
 
