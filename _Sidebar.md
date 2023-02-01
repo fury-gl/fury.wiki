@@ -2,3 +2,4 @@
 - [Google Summer of Code 2020](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2020)
 - [Google Summer of Code 2021](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2021)
 - [Google Summer of Code 2022](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2022-(GSOC2022))
+- [Google Summer of Code 2023](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2023-(GSOC2023))
