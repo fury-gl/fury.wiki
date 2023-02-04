@@ -48,7 +48,7 @@ If you have any questions or if you want to contact a mentor:
 Project 1. **SDF-based uncertainty representation for dMRI glyphs**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=60% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
+<p align="center"><img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
 
 **_Description_**:
 
