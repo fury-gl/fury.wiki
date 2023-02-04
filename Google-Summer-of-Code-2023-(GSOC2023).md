@@ -48,12 +48,11 @@ If you have any questions or if you want to contact a mentor:
 Project 1. **SDF-based uncertainty representation for dMRI glyphs**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=40% src="https://thumbs.gfycat.com/InfatuatedUnevenBasilisk-size_restricted.gif"><img width=40% src="https://64.media.tumblr.com/8293466c334bc7231775d8d47aa1609d/tumblr_p5kwsycE781qio469o1_400.gif">
-</p>
+<p align="center"><img width=60% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
 
 **_Description_**:
 
-Diffusion Magnetic Resonance Imaging (dMRI) is an imaging technique that measures the diffusion of water molecules in biological tissue. This non-invasive technique is a practical way to obtain *in vivo* images of the brain in which many obstacles, such as axonal membranes and myelin, usually restrict the diffusion of water within the tissue. By studying changes in water diffusion, we can detect abnormalities caused by some neurological conditions, such as tumors affecting water diffusion in the disturbed area.
+Diffusion Magnetic Resonance Imaging (dMRI) is an imaging technique that measures the diffusion of water molecules in biological tissue. This non-invasive technique is a practical way to obtain _in vivo_ images of the brain in which many obstacles, such as axonal membranes and myelin, usually restrict the diffusion of water within the tissue. By studying changes in water diffusion, we can detect abnormalities caused by some neurological conditions, such as tumors affecting water diffusion in the disturbed area.
 
 The technical process to get detailed voxelwise diffusion information is by capturing multiple dMRI images from different magnetic field directions and strengths. Then, depending on the acquisition criteria, either a Diffusion Tensor Imaging (DTI) [1] based model or a High Angular Resolution Diffusion Imaging (HARDI) [5] based model is used to reconstruct the directional information within each voxel. Finally, each one of these techniques is graphically represented with distinct glyphs, Tensors, and Orientation Distribution Functions (ODF), respectively.
 
@@ -76,7 +75,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Skills Required_**: Python, VTK, FURY and Shading Language knowledge (GLSL)
 
-**_Potential Mentors_**: Javier Guaje and Eleftherios Garyfallidis
+**_Mentors_**: Javier Guaje and Eleftherios Garyfallidis
 
 **_Related References and Links_**:
 
