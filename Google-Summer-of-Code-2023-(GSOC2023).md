@@ -45,46 +45,45 @@ If you have any questions or if you want to contact a mentor:
 - [join our discord community](https://discord.gg/aXRZmmM) and ask them to our GSOC channel.
 
 
-Project 1. **Tessellated-like actors**
+Project 1. **SDF-based uncertainty representation for dMRI glyphs**
 ------------------------------------------------------------------------
-
-**_Description_**:
-
-Tessellation shaders (TS) were added to OpenGL since the 4th version with the purpose of providing improved dynamic subdivision of vertex sets into smaller primitives [1]. In real-time graphics, these shaders could be used to add and/or subtract details dynamically from a 3D polygon mesh and its silhouette edges based on control parameters such as camera distance [2, 3, 4]. Although the capabilities of the TS have a huge potential for real-time scientific visualization the rendering pipeline [5] supported by VTK does not provide access to them [6]. Fortunately, there is another type of shader in the rendering pipeline supported by VTK with the potential to achieve similar effects. That is the geometry shader (GS), which is an optional step between the vertex shader (VS) and the fragment shader (FS) [7]. The main purpose of the GS is to expand or compress geometries based on the vertex passed from the VS [7]. Even if the TS and GS might seem to serve the same purposes, the truth is that TS were designed for massive dynamic polygon amplification, whereas GS were designed for per-primitive operations and coincidentally this includes small and fixed amplification operations [8]. This makes GS a suitable option to perform such operations in some FURY actors.
 
 <p align="center"><img width=40% src="https://thumbs.gfycat.com/InfatuatedUnevenBasilisk-size_restricted.gif"><img width=40% src="https://64.media.tumblr.com/8293466c334bc7231775d8d47aa1609d/tumblr_p5kwsycE781qio469o1_400.gif">
 </p>
 
-In this project, the student will add geometry shaders programs to the peak, billboard, and box actors to dynamically expand or compress the underlying geometry based on camera properties.
+**_Description_**:
+
+Diffusion Magnetic Resonance Imaging (dMRI) is an imaging technique that measures the diffusion of water molecules in biological tissue. This non-invasive technique is a practical way to obtain *in vivo* images of the brain in which many obstacles, such as axonal membranes and myelin, usually restrict the diffusion of water within the tissue. By studying changes in water diffusion, we can detect abnormalities caused by some neurological conditions, such as tumors affecting water diffusion in the disturbed area.
+
+The technical process to get detailed voxelwise diffusion information is by capturing multiple dMRI images from different magnetic field directions and strengths. Then, depending on the acquisition criteria, either a Diffusion Tensor Imaging (DTI) [1] based model or a High Angular Resolution Diffusion Imaging (HARDI) [5] based model is used to reconstruct the directional information within each voxel. Finally, each one of these techniques is graphically represented with distinct glyphs, Tensors, and Orientation Distribution Functions (ODF), respectively.
+
+Traditional rendering engines discretize Tensor and ODF surfaces using triangles or quadrilateral polygons. The visual quality of these elements depends on the number of polygons used to build the 3D mesh, i.e., a smoother surface will require more polygons. However, increasing the amount of rendered polygons comes at the cost of performance as it decreases the number of frames per second (FPS), which might compromise the real-time interactivity of a visualization.
+
+This project aims to use advanced computer graphics techniques to speed up the pipeline for visualizing directional information in dMRI data. The candidate will improve the representation of several kinds of glyphs using techniques such as Geometry Amplification, Billboarding [4], Signed Distance Functions (SDFs) [3], and Ray Marching [2].
 
 **_Project Steps_**:
 
- - Step 1: Understand how FURY works (FURY’s pipeline, shading, peak representation, billboard/impostor actors, and box actor).
- - Step 2: Get familiar with the Rendering Pipeline and its implementation in VTK and FURY.
- - Step 3: Improve the creation of peaks by using geometry shaders.
- - Step 4: Implement a geometry shader to dynamically expand and compress peaks based on camera properties.
- - Step 5: Implement a geometry shader to dynamically expand and compress FURY’s billboards and boxes based on camera properties.
- - Step 6: Implement a common API to control the interaction based on camera properties.
+ - Step 1: Implement a parallelized version of computer-generated billboards using geometry shaders for amplification.
+ - Step 2: Model the mathematical functions that express the geometry of ellipsoids glyphs and implement them using Ray Marching techniques.
+ - Step 3: Model the mathematical functions that express the geometry of ODF glyphs and implement them using Ray Marching techniques.
+ - Step 4: Use SDF properties and techniques to propose a visual representation of the uncertainty of dMRI reconstruction models.
 
 Along the development process, the student will produce tests and documentation for the resulting code and API.
 
-**_Difficulty_**: Intermediate-Advanced
+**_Difficulty_**: Advanced
 
-**_Project Length_**: Part-time (175 hours)  or Full-Time (350 hours)
+**_Project Length_**: Full-Time
 
-**_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (preferentially: GLSL)
+**_Skills Required_**: Python, VTK, FURY and Shading Language knowledge (GLSL)
 
-**_Potential Mentors_**: Javier Guaje and Filipi N. Silva
+**_Potential Mentors_**: Javier Guaje and Eleftherios Garyfallidis
 
 **_Related References and Links_**:
- 1. Tessellation shaders documentation ([link](https://www.khronos.org/opengl/wiki/Tessellation)).
- 2. Showcase of tessellation shaders in Pixar’s Presto with OpenSubdiv ([link](https://youtu.be/hnFSVx7NhmM?t=518)).
- 3. OpenSubdiv documentation. See comparison between subdivision and tessellation ([link](https://graphics.pixar.com/opensubdiv/docs/subdivision_surfaces.html)).
- 4. Subdivision paper ([link](https://graphics.pixar.com/library/Geri/paper.pdf)).
- 5. The rendering pipeline ([link](https://www.khronos.org/opengl/wiki/Rendering_Pipeline_Overview)).
- 6. Tessellation shaders in VTK ([link](https://discourse.vtk.org/t/use-of-tessellation-shader-in-vtk/1181)).
- 7. Geometry shaders documentation ([link](https://www.khronos.org/opengl/wiki/Geometry_Shader)).
- 8. History of hardware tessellation ([link](https://www.rastergrid.com/blog/2010/09/history-of-hardware-tessellation/)).
+[1] Basser, P. J., Mattiello, J., & LeBihan, D. (1994). Estimation of the effective self-diffusion tensor from the NMR spin echo. Journal of Magnetic Resonance, Series B, 103(3), 247-254.
+[2] Hart, J. C., Sandin, D. J., & Kauffman, L. H. (1989, July). Ray tracing deterministic 3-D fractals. In Proceedings of the 16th annual conference on Computer graphics and interactive techniques (pp. 289-296).
+[3] Hart, J. C. (1996). Sphere tracing: A geometric method for the antialiased ray tracing of implicit surfaces. The Visual Computer, 12(10), 527-545.
+[4] Jeschke, S., Wimmer, M., & Purgathofer, W. (2005, September). Image-based representations for accelerated rendering of complex scenes. In Eurographics (State of the Art Reports) (pp. 1-20).
+[5] Tournier, J. D., Calamante, F., Gadian, D. G., & Connelly, A. (2004). Direct estimation of the fiber orientation density function from diffusion-weighted MRI data using spherical deconvolution. Neuroimage, 23(3), 1176-1185.
 
 
 Project 2. **Enable Global Illumination in FURY**
