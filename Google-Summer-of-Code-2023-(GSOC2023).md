@@ -71,7 +71,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Difficulty_**: Advanced
 
-**_Project Length_**: Full-Time
+**_Project Length_**: Full-Time (350 hours)
 
 **_Skills Required_**: Python, VTK, FURY and Shading Language knowledge (GLSL)
 
@@ -105,7 +105,7 @@ Along the development process, the student will produce tests and documentation 
 
 **_Difficulty_**: Advanced
 
-**_Project Length_**: Full-time project (350hours)
+**_Project Length_**: Full-Time (350 hours)
 
 **_Skills Required_**: Excellent knowledge of Shading Languages and GLSL. Good knowledge of Computer Graphics. 
 
