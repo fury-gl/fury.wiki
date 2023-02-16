@@ -44,15 +44,42 @@ If you have any questions or if you want to contact a mentor:
 - [open a new discussion](https://github.com/fury-gl/fury/discussions/new) with GSOC as a category.
 - [join our discord community](https://discord.gg/aXRZmmM) and ask them to our GSOC channel.
 
+Project 1. **Scientific axes for FURY**
+------------------------------------------------------------------------
 
-Project 1. **SDF-based uncertainty representation for dMRI glyphs**
+<p align="center"><img width=50% src="https://user-images.githubusercontent.com/9929496/219376799-1da975ad-5b8c-4a43-b681-93c5bcfa1277.png"></p>
+
+**_Description_**:
+
+The ability to effectively display scientific data requires a correspondence between the actual and displayed scales and the use of axes to indicate such scales. Many visualization frameworks, such as d3 and Matplotlib, include a variety of ways to generate axes and frames based on the domain of the plotted data. In 3D, axes can be represented by lines or grid planes, and more work is needed to make them practical (such as displaying shadows or lines perpendicular to the grid planes). This project aims to implement a comprehensive set of actors to display dynamic scientific axes, both in 2D and 3D. This includes the development of a user-friendly API for defining ranges, linear and non-linear transformations, and customizing axes with colors, widths, labels, ticks, and more. Additionally, the project will implement high-quality 3D grids with support for shadows and orthogonal lines, as well as 2D axes, with improved heuristics for distributing labels and ticks. The axes will be animatedly through the keyframe animation API, allowing for interpolation between changes. The implementation of these features will significantly enhance the ability of FURY to produce high-quality scientific visualizations that accurately communicate data to the intended audience.
+
+**_Project Steps_**:
+
+ - Step 1: Create the API to define ranges: linear and non-linear (log, polar, hyperbolic) transformations for axes.
+ - Step 2: Implement actors to display 2D and 3D axes in high quality, with support for colors, width, labels, ticks, etc.
+ - Step 3: Implement 3D grids supporting shadows or perpendicular lines.
+ - Step 4: Improve heuristics to distribute labels and ticks.
+ - Step 5: Add support for legends for markers and colors.
+ - Step 6: Improve heuristics to distribute labels and ticks.
+
+During development, the candidate will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Beginner
+
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required_**: Python, VTK, and FURY
+
+**_Mentors_**: Filipi N. Silva and Serge Koudoro
+
+Project 2. **SDF-based uncertainty representation for dMRI glyphs**
 ------------------------------------------------------------------------
 
 <p align="center"><img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
 
 **_Description_**:
 
-Diffusion Magnetic Resonance Imaging (dMRI) is an imaging technique that measures the diffusion of water molecules in biological tissue. This non-invasive technique is a practical way to obtain _in vivo_ images of the brain in which many obstacles, such as axonal membranes and myelin, usually restrict the diffusion of water within the tissue. By studying changes in water diffusion, we can detect abnormalities caused by some neurological conditions, such as tumors affecting water diffusion in the disturbed area.
+Diffusion Magnetic Resonance Imaging (dMRI) is an imaging technique that measures the diffusion of water molecules in biological tissue. This non-invasive technique is a practical way to obtain in vivo images of the brain in which many obstacles, such as axonal membranes and myelin, usually restrict the diffusion of water within the tissue. By studying changes in water diffusion, we can detect abnormalities caused by some neurological conditions, such as tumors affecting water diffusion in the disturbed area.
 
 The technical process to get detailed voxelwise diffusion information is by capturing multiple dMRI images from different magnetic field directions and strengths. Then, depending on the acquisition criteria, either a Diffusion Tensor Imaging (DTI) [1] based model or a High Angular Resolution Diffusion Imaging (HARDI) [5] based model is used to reconstruct the directional information within each voxel. Finally, each one of these techniques is graphically represented with distinct glyphs, Tensors, and Orientation Distribution Functions (ODF), respectively.
 
@@ -65,13 +92,13 @@ This project aims to use advanced computer graphics techniques to speed up the p
  - Step 1: Implement a parallelized version of computer-generated billboards using geometry shaders for amplification.
  - Step 2: Model the mathematical functions that express the geometry of ellipsoids glyphs and implement them using Ray Marching techniques.
  - Step 3: Model the mathematical functions that express the geometry of ODF glyphs and implement them using Ray Marching techniques.
- - Step 4: Use SDF properties and techniques to propose a visual representation of the uncertainty of dMRI reconstruction models.
+ - Step 4: Use SDF properties and techniques to represent the uncertainty of dMRI reconstruction models.
 
-Along the development process, the student will produce tests and documentation for the resulting code and API.
+During development, the candidate will produce tests and documentation for the resulting code and API.
 
 **_Difficulty_**: Advanced
 
-**_Project Length_**: Full-Time (350 hours)
+**_Project Length_**: Full-time (350 hours) project
 
 **_Skills Required_**: Python, VTK, FURY and Shading Language knowledge (GLSL)
 
@@ -79,18 +106,13 @@ Along the development process, the student will produce tests and documentation 
 
 **_Related References and Links_**:
 
-[1] Basser, P. J., Mattiello, J., & LeBihan, D. (1994). Estimation of the effective self-diffusion tensor from the NMR spin echo. Journal of Magnetic Resonance, Series B, 103(3), 247-254.
+- [1] Basser, P. J., Mattiello, J., & LeBihan, D. (1994). Estimation of the effective self-diffusion tensor from the NMR spin echo. Journal of Magnetic Resonance, Series B, 103(3), 247-254.
+- [2] Hart, J. C., Sandin, D. J., & Kauffman, L. H. (1989, July). Ray tracing deterministic 3-D fractals. In Proceedings of the 16th annual conference on Computer graphics and interactive techniques (pp. 289-296).
+- [3] Hart, J. C. (1996). Sphere tracing: A geometric method for the antialiased ray tracing of implicit surfaces. The Visual Computer, 12(10), 527-545.
+- [4] Jeschke, S., Wimmer, M., & Purgathofer, W. (2005, September). Image-based representations for accelerated rendering of complex scenes. In Eurographics (State of the Art Reports) (pp. 1-20).
+- [5] Tournier, J. D., Calamante, F., Gadian, D. G., & Connelly, A. (2004). Direct estimation of the fiber orientation density function from diffusion-weighted MRI data using spherical deconvolution. Neuroimage, 23(3), 1176-1185.
 
-[2] Hart, J. C., Sandin, D. J., & Kauffman, L. H. (1989, July). Ray tracing deterministic 3-D fractals. In Proceedings of the 16th annual conference on Computer graphics and interactive techniques (pp. 289-296).
-
-[3] Hart, J. C. (1996). Sphere tracing: A geometric method for the antialiased ray tracing of implicit surfaces. The Visual Computer, 12(10), 527-545.
-
-[4] Jeschke, S., Wimmer, M., & Purgathofer, W. (2005, September). Image-based representations for accelerated rendering of complex scenes. In Eurographics (State of the Art Reports) (pp. 1-20).
-
-[5] Tournier, J. D., Calamante, F., Gadian, D. G., & Connelly, A. (2004). Direct estimation of the fiber orientation density function from diffusion-weighted MRI data using spherical deconvolution. Neuroimage, 23(3), 1176-1185.
-
-
-Project 2. **Enable Global Illumination in FURY**
+Project 3. **Enable Global Illumination in FURY**
 ------------------------------------------------------------------------
 
 **_Description_**:
@@ -109,12 +131,12 @@ Along the development process, the student will produce tests and documentation 
 
 **_Skills Required_**: Excellent knowledge of Shading Languages and GLSL. Good knowledge of Computer Graphics. 
 
-**_Potential Mentors_**: Eleftherios Garyfallidis, Javier Guaje.
+**_Potential Mentors_**: Eleftherios Garyfallidis
 
 **_Related references and links_**:
 
 TBA
 
-Project 3. **More Projects to come**
+Project 4. **More Projects to come**
 ------------------------------------------------------------------------
 
