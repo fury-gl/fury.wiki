@@ -152,31 +152,6 @@ During development, the candidate will produce tests and documentation for the r
 - [4] Jeschke, S., Wimmer, M., & Purgathofer, W. (2005, September). Image-based representations for accelerated rendering of complex scenes. In Eurographics (State of the Art Reports) (pp. 1-20).
 - [5] Tournier, J. D., Calamante, F., Gadian, D. G., & Connelly, A. (2004). Direct estimation of the fiber orientation density function from diffusion-weighted MRI data using spherical deconvolution. Neuroimage, 23(3), 1176-1185.
 
-Project 4. **Enable Global Illumination in FURY**
-------------------------------------------------------------------------
-
-**_Description_**:
-
-FURY includes Physically-Based Rendering methods for showing materials as similar as possible to real actual objects. We are currently support spotlights or image-based lighting (IBL) also known as skyboxes but we do not support global illumination. Global illumination allows reflections between objects of the same scene. See the example below.
-
-![](https://media.giphy.com/media/xT8qBukJmGbX4T45sk/giphy-downsized-large.gif)
-
-In addition to allowing for global illumination you will have to support soft and hard shadows. Soft shadows allow for a larger light source than point sources. Hard shadows are usually the default that will be used with spotlights.
-
-Along the development process, the student will produce tests and documentation for the resulting code and API.
-
-**_Difficulty_**: Advanced
-
-**_Project Length_**: Full-Time (350 hours)
-
-**_Skills Required_**: Excellent knowledge of Shading Languages and GLSL. Good knowledge of Computer Graphics. 
-
-**_Potential Mentors_**: Eleftherios Garyfallidis
-
-**_Related references and links_**:
-
-TBA
-
-Project 5. **More Projects to come**
+**More Projects to come**
 ------------------------------------------------------------------------
 
