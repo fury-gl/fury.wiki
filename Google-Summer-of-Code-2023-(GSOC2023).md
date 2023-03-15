@@ -75,7 +75,10 @@ During development, the candidate will produce tests and documentation for the r
 Project 2. **Fast 3D kernel-based density rendering using billboards**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=50% src="https://user-images.githubusercontent.com/9929496/219376799-1da975ad-5b8c-4a43-b681-93c5bcfa1277.png"></p>
+<p align="center">
+<img width=40% src="https://user-images.githubusercontent.com/9929496/225406376-07334649-8bd3-4b22-9367-bde8b4862a2f.png">
+<img width=40% src="https://user-images.githubusercontent.com/9929496/225406707-bf3359d9-9d8c-4e1d-a775-96f3a757f3b5.png">
+</p>
 
 **_Description_**:
 
