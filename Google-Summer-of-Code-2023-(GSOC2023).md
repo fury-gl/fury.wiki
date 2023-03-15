@@ -72,7 +72,47 @@ During development, the candidate will produce tests and documentation for the r
 
 **_Mentors_**: Filipi N. Silva and Serge Koudoro
 
-Project 2. **SDF-based uncertainty representation for dMRI glyphs**
+Project 2. **Fast 3D kernel-based density rendering using billboards**
+------------------------------------------------------------------------
+
+<p align="center"><img width=50% src="https://user-images.githubusercontent.com/9929496/219376799-1da975ad-5b8c-4a43-b681-93c5bcfa1277.png"></p>
+
+**_Description_**:
+
+Kernel-density estimation (KDE) [1] can be helpful in scientific visualization by providing a smooth representation of large, complex data sets, such as a cloud of many points. For example, in physics, it can be used to visualize the distribution of particle positions in a simulation, allowing for the identification of clustering, voids, and other patterns that may not be immediately apparent in a traditional scatter plot. The smooth representation provided by kernel-density visualization helps to uncover essential insights in sizeable scientific data sets. This project aims to implement a real-time 2D and 3D actor for FURY to render density maps based on cloud of points. KDE can be implemented in many forms [2-6]. However, to properly support dynamic content and user interactions, rendering should be accomplished as fast as possible. Here, we propose using float framebuffers to store the density data, which can be calculated in the GPU using billboards [6]. Each billboard encodes the density pattern of a single point. These are combined via simple addition into a single float texture, which can then be mapped to a color. It would also be desirable to support surface kernels [7-9].
+
+**_Project Steps_**:
+
+ - Step 1: Experiment and use float framebuffers in FURY.
+ - Step 2: Implement a simple API to deal with float framebuffers.
+ - Step 3: Create shaders using colormaps to render the float framebuffer.
+ - Step 4: Allow the composition of multiple float framebuffers.
+ - Step 5: Use billboards to draw density to the float framebuffers.
+ - Step 6 (Optional): Implement Surface Density Estimate (SDE).
+
+During development, the candidate will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Beginner
+
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (GLSL)
+
+**_Mentors_**: Filipi N. Silva and Javier Guaje
+
+**_Related References and Links_**:
+
+- [1] [https://en.wikipedia.org/wiki/Kernel_density_estimation](https://en.wikipedia.org/wiki/Kernel_density_estimation).
+- [2] [https://sites.google.com/site/dlampetest/blog/kde-in-webgl](https://sites.google.com/site/dlampetest/blog/kde-in-webgl).
+- [3] [https://www.youtube.com/watch?v=bBuMniXbrcg](https://www.youtube.com/watch?v=bBuMniXbrcg).
+- [4] [http://ii.uib.no/vis_old/teaching/vis-project/2011-spring/lampe/index.html](http://ii.uib.no/vis_old/teaching/vis-project/2011-spring/lampe/index.html).
+- [5] [https://www.youtube.com/watch?v=bBuMniXbrcg](https://www.youtube.com/watch?v=bBuMniXbrcg).
+- [6] [https://github.com/filipinascimento/PACSExplorer/blob/782e52334a635528ec3ab4c7a4409cc88958d3ba/lib/density-gl.js](https://github.com/filipinascimento/PACSExplorer/blob/782e52334a635528ec3ab4c7a4409cc88958d3ba/lib/density-gl.js).
+- [7] [https://ieeexplore.ieee.org/document/8525340](https://ieeexplore.ieee.org/document/8525340).
+- [8] [https://hewenbin.github.io/sde/](https://hewenbin.github.io/sde/).
+- [9] [https://hewenbin.github.io/sde/javascript/examples/sde.html](https://hewenbin.github.io/sde/javascript/examples/sde.html).
+
+Project 3. **SDF-based uncertainty representation for dMRI glyphs**
 ------------------------------------------------------------------------
 
 <p align="center"><img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
@@ -112,7 +152,7 @@ During development, the candidate will produce tests and documentation for the r
 - [4] Jeschke, S., Wimmer, M., & Purgathofer, W. (2005, September). Image-based representations for accelerated rendering of complex scenes. In Eurographics (State of the Art Reports) (pp. 1-20).
 - [5] Tournier, J. D., Calamante, F., Gadian, D. G., & Connelly, A. (2004). Direct estimation of the fiber orientation density function from diffusion-weighted MRI data using spherical deconvolution. Neuroimage, 23(3), 1176-1185.
 
-Project 3. **Enable Global Illumination in FURY**
+Project 4. **Enable Global Illumination in FURY**
 ------------------------------------------------------------------------
 
 **_Description_**:
@@ -137,6 +177,6 @@ Along the development process, the student will produce tests and documentation 
 
 TBA
 
-Project 4. **More Projects to come**
+Project 5. **More Projects to come**
 ------------------------------------------------------------------------
 
