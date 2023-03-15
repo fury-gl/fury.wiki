@@ -140,7 +140,7 @@ During development, the candidate will produce tests and documentation for the r
 
 **_Project Length_**: Full-time (350 hours) project
 
-**_Skills Required_**: Python, VTK, FURY and Shading Language knowledge (GLSL)
+**_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (GLSL)
 
 **_Mentors_**: Javier Guaje and Eleftherios Garyfallidis
 
@@ -151,6 +151,57 @@ During development, the candidate will produce tests and documentation for the r
 - [3] Hart, J. C. (1996). Sphere tracing: A geometric method for the antialiased ray tracing of implicit surfaces. The Visual Computer, 12(10), 527-545.
 - [4] Jeschke, S., Wimmer, M., & Purgathofer, W. (2005, September). Image-based representations for accelerated rendering of complex scenes. In Eurographics (State of the Art Reports) (pp. 1-20).
 - [5] Tournier, J. D., Calamante, F., Gadian, D. G., & Connelly, A. (2004). Direct estimation of the fiber orientation density function from diffusion-weighted MRI data using spherical deconvolution. Neuroimage, 23(3), 1176-1185.
+
+Project 4. **Dynamic text rendering with support for UTF-8 and FreeType-compatible fonts**
+------------------------------------------------------------------------
+
+<p align="center"><img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
+
+**_Description_**:
+
+Rendering text in a 3D environment is a crucial component for scientific visualizations, but it also presents several challenges [1, 2]. Proper font spacing and other glyph metrics must be considered to ensure the readability and overall quality of the text [3, 4]. Efficiently rendering large amounts of text requires managing multiple textures and storing many glyphs, which can be challenging. 
+
+To overcome these challenges, implementing a dynamic text rendering system in FURY will bring numerous benefits to the scientific visualization community. With support for UTF-8 and FreeType-compatible fonts, users will have access to a wide range of font options, and the use of texture atlases and GPU-based rendering will allow for efficient rendering of large amounts of text. Advanced text features such as justification, baseline alignment, and underlining will further enhance the functionality of the text rendering system. Texture atlas caching is necessary to store and retrieve large numbers of font glyphs efficiently. Another important aspect of text rendering is the proper implementation of font spacing, which ensures even spacing between letters and lines, making text legible. 
+
+Using signed distance fields (SDF) [5] and multichannel signed distance fields (MSDF) [6-12] can further enhance the quality of text rendering by providing a smooth and accurate representation of font edges across different scales. The ability to render latex formulas adds another functionality to the text-rendering system, allowing users to include mathematical equations in their visualizations. These advanced techniques are crucial for creating high-quality and professional-looking scientific visualizations in FURY. This project focuses on implementing a dynamic text rendering engine on top of the FURY API that encompasses these features and technologies. 
+
+Currently, an existing PR [#489](https://github.com/fury-gl/fury/pull/489) works for monospaced fonts.
+
+**_Project Steps_**:
+
+ - Step 1: Rebase, test, and finish the existing PR: [#489](https://github.com/fury-gl/fury/pull/489).
+ - Step 2: Implement a system to render font glyphs (or a combination of them) to a texture atlas dynamically while also storing glyph metrics, such as the correct kerning as shown in [1]. We recommend using the freetype2 libs (see [3]).
+ - Step 3: Use multiple textures to cache many glyphs. Options to add, remove, compact, and find space in texture atlases. Also, create new textures as needed.
+ - Step 4: Render the text using billboards while allowing different options for vertical and horizontal alignment. Use stored glyph metrics to address glyph spacing adequately. See the existing PR.
+ - Step 5: Add support for signed distance fields (SDF) and multichannel signed distance fields (MSDF) generation via GPU-based distance transform.
+ - Step 6: Support rendering SDF and MSDF.
+ - Step 7: Implement other advanced text features, e.g., text justification, baseline alignment, underline, outline, bold, etc.
+ - Step 8: Latex rendering.
+
+During development, the candidate will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Advanced
+
+**_Project Length_**: Full-time (350 hours) project
+
+**_Skills Required_**: Python, VTK, FURY, and Shading Language knowledge (GLSL)
+
+**_Mentors_**: Filipi N. Silva and Bruno Messias
+
+**_Related References and Links_**:
+
+- [1] [https://learnopengl.com/In-Practice/Text-Rendering](https://learnopengl.com/In-Practice/Text-Rendering).
+- [2] [https://nehe.gamedev.net/tutorial/freetype_fonts_in_opengl/24001/](https://nehe.gamedev.net/tutorial/freetype_fonts_in_opengl/24001/).
+- [3] [https://github.com/rougier/freetype-gl](https://github.com/rougier/freetype-gl).
+- [4] [https://github.com/nyorem/fontstash](https://github.com/nyorem/fontstash).
+- [5] Green, C., 2007. Improved alpha-tested magnification for vector textures and special effects. In ACM SIGGRAPH 2007 courses (pp. 9-18). https://dl.acm.org/doi/10.1145/1281500.1281665.
+- [6] [https://levelup.gitconnected.com/msdf-font-rendering-in-webgl-91ce192d2bec](https://levelup.gitconnected.com/msdf-font-rendering-in-webgl-91ce192d2bec).
+- [7] [https://github.com/soimy/msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml).
+- [8] [https://medium.com/@calebfaith/implementing-msdf-font-in-opengl-ea09a9ab7e00](https://medium.com/@calebfaith/implementing-msdf-font-in-opengl-ea09a9ab7e00).
+- [9] [https://www.youtube.com/watch?v=r-2z-ccuZKE](https://www.youtube.com/watch?v=r-2z-ccuZKE).
+- [10] [https://github.com/maltaisn/msdf-gdx](https://github.com/maltaisn/msdf-gdx).
+- [11] [https://github.com/Chlumsky/msdfgen](https://github.com/Chlumsky/msdfgen).
+- [12] [http://inter-illusion.com/assets/I2SmartEdgeManual/SmartEdge.html?MultiChannelDistanceFields.html](http://inter-illusion.com/assets/I2SmartEdgeManual/SmartEdge.html?MultiChannelDistanceFields.html).
 
 **More Projects to come**
 ------------------------------------------------------------------------
