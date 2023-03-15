@@ -155,7 +155,7 @@ During development, the candidate will produce tests and documentation for the r
 Project 4. **Dynamic text rendering with support for UTF-8 and FreeType-compatible fonts**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
+<p align="center"><img width=50% src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExODFiODg0MTZkM2U5MGI3YTJjY2YyNDA1OWI1ZDdkMTVjZDhhNTlhMiZjdD1n/TJ4IYgIYlhuDUmfS4K/giphy.gif"></p>
 
 **_Description_**:
 
