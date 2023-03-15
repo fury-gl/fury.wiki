@@ -47,7 +47,9 @@ If you have any questions or if you want to contact a mentor:
 Project 1. **Scientific axes for FURY**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=50% src="https://user-images.githubusercontent.com/9929496/219376799-1da975ad-5b8c-4a43-b681-93c5bcfa1277.png"></p>
+<div align="center">
+    <img width=50% src="https://user-images.githubusercontent.com/9929496/219376799-1da975ad-5b8c-4a43-b681-93c5bcfa1277.png">
+</div>
 
 **_Description_**:
 
@@ -75,10 +77,10 @@ During development, the candidate will produce tests and documentation for the r
 Project 2. **Fast 3D kernel-based density rendering using billboards**
 ------------------------------------------------------------------------
 
-<p align="center">
-<img width=40% src="https://user-images.githubusercontent.com/9929496/225406376-07334649-8bd3-4b22-9367-bde8b4862a2f.png">
-<img width=40% src="https://user-images.githubusercontent.com/9929496/225406707-bf3359d9-9d8c-4e1d-a775-96f3a757f3b5.png">
-</p>
+<div align="center">
+    <img width=40% src="https://user-images.githubusercontent.com/9929496/225406376-07334649-8bd3-4b22-9367-bde8b4862a2f.png">
+    <img width=40% src="https://user-images.githubusercontent.com/9929496/225406707-bf3359d9-9d8c-4e1d-a775-96f3a757f3b5.png">
+</div>
 
 **_Description_**:
 
@@ -118,7 +120,9 @@ During development, the candidate will produce tests and documentation for the r
 Project 3. **SDF-based uncertainty representation for dMRI glyphs**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png"></p>
+<div align="center">
+    <img width=80% src="https://user-images.githubusercontent.com/9929496/216785047-60466d7f-ba1b-4f39-a9fc-cda60a1fab3d.png">
+</div>
 
 **_Description_**:
 
@@ -158,7 +162,11 @@ During development, the candidate will produce tests and documentation for the r
 Project 4. **Dynamic text rendering with support for UTF-8 and FreeType-compatible fonts**
 ------------------------------------------------------------------------
 
-<p align="center"><img width=50% src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExODFiODg0MTZkM2U5MGI3YTJjY2YyNDA1OWI1ZDdkMTVjZDhhNTlhMiZjdD1n/TJ4IYgIYlhuDUmfS4K/giphy.gif"></p>
+<div align="center">
+    <img width=30% src="https://user-images.githubusercontent.com/9929496/225407659-f3fbbe78-dda4-48eb-b7ab-e180a4bddfd2.png">
+    <img width=30% src="https://user-images.githubusercontent.com/9929496/225410540-dfcda490-ea90-4fd3-bc92-557f58986d11.png">
+    <img width=30% src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExODFiODg0MTZkM2U5MGI3YTJjY2YyNDA1OWI1ZDdkMTVjZDhhNTlhMiZjdD1n/TJ4IYgIYlhuDUmfS4K/giphy.gif">
+</div>
 
 **_Description_**:
 
