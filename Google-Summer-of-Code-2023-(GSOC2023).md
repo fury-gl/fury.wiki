@@ -216,7 +216,7 @@ During development, the candidate will produce tests and documentation for the r
 
 
 Project 5. **Update user interface widget + Explore new UI Framework**
------------------------------------------------
+----------------------------------------------------------------------
 
 **_Description_**: 
 
@@ -233,9 +233,11 @@ Here are the different steps to achieve:
 
 **_Difficulty_**: intermediate
 
+**_Project Length_**: Full-time (350 hours) project
+
 **_Skills required_**: Python and VTK
 
-**_Potential Mentors_**: TBD (Serge Koudoro, Eleftherios Garyfallidis)
+**_Potential Mentors_**: Serge Koudoro, Eleftherios Garyfallidis
 
 
 **More Projects to come**
