@@ -214,6 +214,30 @@ During development, the candidate will produce tests and documentation for the r
 - [11] [https://github.com/Chlumsky/msdfgen](https://github.com/Chlumsky/msdfgen).
 - [12] [http://inter-illusion.com/assets/I2SmartEdgeManual/SmartEdge.html?MultiChannelDistanceFields.html](http://inter-illusion.com/assets/I2SmartEdgeManual/SmartEdge.html?MultiChannelDistanceFields.html).
 
+
+Project 5. **Update user interface widget + Explore new UI Framework**
+-----------------------------------------------
+
+**_Description_**: 
+
+In this project, you update scifi-like 3D and 2D user interfaces inspired by Guardians of the Galaxy [video](https://www.youtube.com/watch?v=b0ve2nHEVWw). FURY provides many visualization capabilities. However, we were not happy with interactive capabilities found in existing GUIs. For this reason, we built our own UI engine. No Qt! Everything is integrated into the VTK scene. 
+In this project, you will improve this work and add explore new way to handle our widgets. The motto of this project is to make everything interactive without performance issues.
+
+<p align="center"><img src="https://raw.githubusercontent.com/fury-gl/fury-communication-assets/main/ui_tab.gif"></p>
+
+Here are the different steps to achieve:
+
+- Step 1: Get familiar with the library by fixing some issues with some previous UI.
+- Step 2: Fix multiple UI Element (comboxbox, tabui, fieldialog, Tree UI...)
+- Step 3: Explore a new framework with one existing UI element (to select together) 
+
+**_Difficulty_**: intermediate
+
+**_Skills required_**: Python and VTK
+
+**_Potential Mentors_**: TBD (Serge Koudoro, Eleftherios Garyfallidis)
+
+
 **More Projects to come**
 ------------------------------------------------------------------------
 
