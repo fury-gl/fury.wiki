@@ -33,7 +33,7 @@ Potential candidates should follow all these steps before applying for the GSoC:
 This is a requirement from the PSF; it can help you get some idea of how things would work during the GSoC.  
 
 
-<h1 align="center"><u>Project Ideas (1) </u></h1> 
+<h1 align="center"><u>Project Ideas (3) </u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
@@ -57,10 +57,10 @@ The primary objective is to implement key improvements, including transitioning 
  - Step 1: keyword-only arguments integration.
  - Step 2: lazy loading implementation.
  - Step 3: Improve and simplify the management of the current website.
+ - Step 4: Improve Issues and Pull Requests Triage + Triage automation.
  - Step 4: Integrates multiple Github Actions to simplify the workflows.
- - Step 5: Refactor some FURY packages. 
-
-During development, the candidate will produce tests and documentation for the resulting code and API.
+ - Step 5: Refactor some FURY packages + Improves Docstring
+ - Step 6: Add Tutorials
 
 **_Difficulty_**: Beginner
 
@@ -70,6 +70,58 @@ During development, the candidate will produce tests and documentation for the r
 
 **_Mentors_**: Serge Koudoro
 
+
+Project 2. **Improving Community Engagement: AI communication automation using LLM**
+------------------------------------------------------------------------------------
+
+
+**_Description_**:
+
+The primary objective is to implement an AI communication wizard in Python! Your mission is to revolutionize the way we connect with our vibrant community. Picture this savvy bot delving into the vast realms of our website, documentation, blog, and even the lively discussions on Discord and GitHub. 
+
+This ingenious AI marvel is designed to be a maestro of communication, perpetually learning from every platform interaction. Imagine its prowess: effortlessly responding to common queries on GitHub discussions, holding insightful conversations in our lively Discord channel, and taking the helm of our Twitter account to curate and broadcast engaging content. From summarizing blog posts to showcasing merged pull requests and sparking highlights in discussions, this AI agent is poised to be the maestro of seamless, dynamic communication across all our channels.
+
+**_Project Steps_**:
+
+ - Step 1: Choose technology to use.
+ - Step 2: Starting Learning process
+ - Step 3: Implement discord Integration.
+ - Step 4: Implement Github Integration
+ - Step 4: Implement Twitter integration 
+
+During development, the candidate will produce tests and documentation for the resulting code and API.
+
+**_Difficulty_**: Beginner / Intermediate
+
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required_**: Python, LLM, Rest API.
+
+**_Mentors_**: Serge Koudoro
+
+
+Project 3. **Integration of WGPU backend using wgpu-py**
+--------------------------------------------------------
+
+**_Description_**:
+
+Dive into the cutting-edge world of graphics with the Integration of WGPU Backend into FURY using wgpu-py! This exciting collaboration opens doors to enhanced graphics capabilities, fusing the versatility of FURY with the robustness of the WGPU backend. Brace yourself for a seamless fusion of two powerful tools, promising a new era of immersive and accelerated visualizations. 
+
+**_Project Steps_**:
+
+- Step 1: Integrate Basic primitives.
+- Step 2: Integrate Renderer.
+- Step 3: Study this backend limits.
+- Step 4: Streamlines/ Streamtube integration.
+- Step 5: Study and connection both animation framework.
+
+**_Difficulty_**: Advanced
+
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required_**: Python, Shader Programming, OpenGL, scientific visualization.
+
+**_Mentors_**: Elefterios Garyfallidis
 
 
 **More Projects to come**
