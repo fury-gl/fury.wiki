@@ -66,7 +66,7 @@ During development, the candidate will produce tests and documentation for the r
 
 **_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
 
-**_Skills Required_**: Python, Sphinx, and FURY
+**_Skills Required_**: Python, Sphinx.
 
 **_Mentors_**: Serge Koudoro
 
