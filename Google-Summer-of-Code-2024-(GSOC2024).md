@@ -68,7 +68,7 @@ The primary objective is to implement key improvements, including transitioning 
 
 **_Skills Required_**: Python, Sphinx.
 
-**_Mentors_**: Serge Koudoro
+**_Mentors_**: Serge Koudoro, Nasim Anousheh
 
 
 Project 2. **Improving Community Engagement: AI communication automation using LLM**
@@ -97,7 +97,7 @@ During development, the candidate will produce tests and documentation for the r
 
 **_Skills Required_**: Python, LLM, Rest API.
 
-**_Mentors_**: Serge Koudoro
+**_Mentors_**: Javier Guaje, Serge Koudoro
 
 
 Project 3. **Integration of WGPU backend using wgpu-py**
@@ -121,7 +121,7 @@ Dive into the cutting-edge world of graphics with the Integration of WGPU Backen
 
 **_Skills Required_**: Python, Shader Programming, OpenGL, scientific visualization.
 
-**_Mentors_**: Elefterios Garyfallidis
+**_Mentors_**: Elefterios Garyfallidis, Serge Koudoro
 
 
 **More Projects to come**
