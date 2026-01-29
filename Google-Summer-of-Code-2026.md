@@ -107,6 +107,35 @@ This project focuses on simplifying website management, improving structure and 
 **_Mentors_**: Maharshi Gor, Eleftherios Garyfallidis
 
 
+Project 3. **Billboard Actors for Existing FURY Actors**
+------------------------------------------------------------------------
+
+
+**_Description_**:
+
+The primary objective is to extend FURY’s visualization capabilities by introducing billboard actors for existing FURY actors. Billboard actors are visual elements that always face the camera, making them particularly useful for annotations, labels, markers, and simplified representations in 3D scenes.
+
+While FURY provides a rich set of actors for scientific visualization, many use cases can benefit from billboard-based representations to improve readability and performance, especially in complex or large-scale visualizations. Adding billboard versions of existing actors will help users create clearer, more informative scenes without sacrificing interactivity.
+
+This project focuses on designing and implementing billboard actors that integrate seamlessly with the current FURY actor system. By reusing existing actors where possible and following FURY’s design principles, this enhancement will improve visual clarity, usability, and flexibility for a wide range of visualization workflows.
+
+**_Project Steps_**:
+
+ - Step 1: Review existing FURY actors and identify candidates for billboard-based implementations.
+ - Step 2: Design a consistent API for billboard actors aligned with existing FURY actor patterns.
+ - Step 3: Implement billboard actors that always face the camera.
+ - Step 4: Integrate billboard actors with existing rendering and interaction systems.
+ - Step 5: Add examples and demonstrations showcasing billboard actor use cases.
+ - Step 6: Document the new billboard actors and their usage in tutorials and references.
+
+**_Difficulty_**: Intermediate - Advance
+
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required_**: Python, VTK basics, Scientific visualization.
+
+**_Mentors_**: Mohamed Abouagour, Maharshi Gor, Serge Koudoro
+
 
 
 **More Projects to come**
