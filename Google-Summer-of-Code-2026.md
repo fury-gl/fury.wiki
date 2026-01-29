@@ -34,7 +34,7 @@ Potential candidates should follow all these steps before applying for the GSoC:
 This is a requirement from the PSF; it can help you get some idea of how things would work during the GSoC.  
 
 
-<h1 align="center"><u>Project Ideas (2) </u></h1> 
+<h1 align="center"><u>Project Ideas (3) </u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
