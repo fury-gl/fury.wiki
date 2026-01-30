@@ -1,6 +1,6 @@
 Welcome to the FURY wiki!
 
-- FURY plan to participate in GSoC2026. For more information, go to [this page](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2026-(GSOC2026))
+- FURY plan to participate in GSoC2026. For more information, go to [this page](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2026)
 - FURY is **NOT** participating in GSoC2025 this year.
 - FURY plan to participate in GSoC2024. For more information, go to [this page](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2024-(GSOC2024))
 - FURY plan to participate in GSoC2023. For more information, go to [this page](https://github.com/fury-gl/fury/wiki/Google-Summer-of-Code-2023-(GSOC2023))
