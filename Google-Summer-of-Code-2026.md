@@ -136,6 +136,30 @@ This project focuses on designing and implementing billboard actors that integra
 
 **_Mentors_**: Mohamed Abouagour, Maharshi Gor, Serge Koudoro
 
+## Project 4. **Exporting FURY Scenes and Animations to Blender for Advanced Rendering**
+
+### **Description:**
+
+The goal of this project is to enable seamless integration between FURY and Blender, allowing users to export 3D scenes and animations from FURY to Blender for advanced rendering. This would expand FURY by tapping into Blender's powerful rendering and animation tools, prividing flexibility in ways that are not currently possible within FURY alone.
+
+The project would involve using the Blender Python API to create an export pipeline that supports exporting 3D scenes, actors, and animations from FURY, retaining key attributes such as geometry, materials, lighting, camera setups, and animations. This functionality will be crucial for users who need high-quality renders for presentations, publications, or advanced visual storytelling.
+
+### **Project Steps:**
+
+- **Step 1:** Review the FURY scene and animation architecture to identify exportable elements.
+- **Step 2:** Design a Blender export interface that seamlessly integrates with FURY, utilizing the Blender Python API.
+- **Step 3:** Implement scene export, ensuring all FURY actors (e.g., meshes, lights, cameras) are correctly translated to Blender-compatible formats.
+- **Step 4:** Implement animation export, preserving animation keyframes, camera movements, and actor transformations.
+- **Step 5:** Test the export pipeline with various FURY scenes, ensuring accuracy and maintaining performance.
+- **Step 6:** Provide documentation and examples demonstrating the export process from FURY to Blender.
+
+### **Difficulty:** Intermediate - Advanced
+
+### **Dedication:** Part-time (175 hours) or full-time (350 hours)
+
+### **Skills Required:** Python, Blender Python API, 3D graphics, Scientific visualization.
+
+### **Mentors:** Mohamed Abouagour, Maharshi Gor, Serge Koudoro
 
 
 **More Projects to come**
