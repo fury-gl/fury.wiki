@@ -146,20 +146,20 @@ The project would involve using the Blender Python API to create an export pipel
 
 ### **Project Steps:**
 
-- **Step 1:** Review the FURY scene and animation architecture to identify exportable elements.
-- **Step 2:** Design a Blender export interface that seamlessly integrates with FURY, utilizing the Blender Python API.
-- **Step 3:** Implement scene export, ensuring all FURY actors (e.g., meshes, lights, cameras) are correctly translated to Blender-compatible formats.
-- **Step 4:** Implement animation export, preserving animation keyframes, camera movements, and actor transformations.
-- **Step 5:** Test the export pipeline with various FURY scenes, ensuring accuracy and maintaining performance.
-- **Step 6:** Provide documentation and examples demonstrating the export process from FURY to Blender.
+- Step 1: Review the FURY scene and animation architecture to identify exportable elements.
+- Step 2: Design a Blender export interface that seamlessly integrates with FURY, utilizing the Blender Python API.
+- Step 3: Implement scene export, ensuring all FURY actors (e.g., meshes, lights, cameras) are correctly translated to Blender-compatible formats.
+- Step 4: Implement animation export, preserving animation keyframes, camera movements, and actor transformations.
+- Step 5: Test the export pipeline with various FURY scenes, ensuring accuracy and maintaining performance.
+- Step 6: Provide documentation and examples demonstrating the export process from FURY to Blender.
 
-### **Difficulty:** Intermediate - Advanced
+**_Difficulty_**: Intermediate - Advanced
 
-### **Dedication:** Part-time (175 hours) or full-time (350 hours)
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours)
 
-### **Skills Required:** Python, Blender Python API, 3D graphics, Scientific visualization.
+**_Skills Required_:** Python, Blender Python API, 3D graphics, Scientific visualization.
 
-### **Mentors:** Mohamed Abouagour, Maharshi Gor, Serge Koudoro
+**_Mentors_:** Mohamed Abouagour, Maharshi Gor, Serge Koudoro
 
 
 **More Projects to come**
