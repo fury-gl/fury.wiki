@@ -139,7 +139,7 @@ This project focuses on designing and implementing billboard actors that integra
 
 **_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
 
-**_Skills Required_**: Python, VTK basics, Scientific visualization.
+**_Skills Required_**: Python, Scientific visualization, Gaming Basic.
 
 **_Mentors_**: Mohamed Abouagour, Maharshi Gor, Serge Koudoro
 
