@@ -34,6 +34,13 @@ Potential candidates should follow all these steps before applying for the GSoC:
 This is a requirement from the PSF; it can help you get some idea of how things would work during the GSoC.  
 
 
+# A Note on the Use of AI: 
+
+The DIPY maintainers are well-versed in AI tools and utilize them regularly. While AI can be a helpful assistant, we expect every contributor to have a deep, line-by-line understanding of their pull requests (PRs). Before submitting, ensure you have thoroughly researched the problem, consulted the documentation, and verified that the issue hasn't already been addressed. Quality and technical accuracy are our priorities; unverified AI-generated content can lead to delays or rejection.
+
+Furthermore, If you submit a PR that is clearly a blind copy-paste from a LLM, it won't just be rejected — it will make you look like you aren't doing the work. Use AI to optimize your workflow, but don't let it make you look like a "black box" contributor. Show us your own thinking.
+
+
 <h1 align="center"><u>Project Ideas (3) </u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
