@@ -41,7 +41,7 @@ The DIPY maintainers are well-versed in AI tools and utilize them regularly. Whi
 Furthermore, If you submit a PR that is clearly a blind copy-paste from a LLM, it won't just be rejected — it will make you look like you aren't doing the work. Use AI to optimize your workflow, but don't let it make you look like a "black box" contributor. Show us your own thinking.
 
 
-<h1 align="center"><u>Project Ideas (3) </u></h1> 
+<h1 align="center"><u>Project Ideas (4) </u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
