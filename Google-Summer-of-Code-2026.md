@@ -45,7 +45,7 @@ Furthermore, If you submit a PR that is clearly a blind copy-paste from a LLM, i
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
-**Notice 2:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
+**Notice 2:** We want to provide the best mentoring to our students, **only 1 or 2 of these projects will be selected.** Not more! 
 
 If you have any questions or if you want to contact a mentor:
 
