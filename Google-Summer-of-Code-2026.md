@@ -20,12 +20,11 @@ Be happy to ask questions directly by choosing one of the following options:
 - [Opening a discussion](https://github.com/fury-gl/fury/discussions/new) and Select GSOC Request
 - [Joining our discord community.](https://discord.gg/aXRZmmM)
 
-### Getting Started
+### Getting Started  (Make sure to use `v2` branch to do all the steps below as we are transitioning to `wgpu`).
 
 Potential candidates should follow all these steps before applying for the GSoC:
 
-1. Take a look at the guidelines on [how to contribute to FURY](https://github.com/fury-gl/fury/blob/master/CONTRIBUTING.rst).
-2. Make sure to use `v2` branch to do all the steps below as we are transitioning to `wgpu`.
+1. Take a look at the guidelines on [how to contribute to FURY](https://github.com/fury-gl/fury/blob/v2/CONTRIBUTING.rst).
 2. Go through the tutorials and examples on the website, make sure you're familiar with the library.
 3. Run the tests. FURY has unit tests that are at about 90% coverage (amount of lines of code tested). Make sure you know how to run them, and if you've never done Python unit tests before you might want to read up on Pytest library.
 4. Figure out how to run a single test! Running one test instead of all of them will speed up your workflow when you are writing your tests! (hint, it's in the contributing docs!)
