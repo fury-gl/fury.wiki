@@ -110,7 +110,7 @@ This project focuses on simplifying website management, improving structure and 
 
 **_Skills Required_**: Python, Web basics (HTML/CSS), Documentation tools.
 
-**_Mentors_**: Maharshi Gor, Eleftherios Garyfallidis
+**_Mentors_**: Maharshi Gor, Praneeth Shetty
 
 
 Project 3. **Billboard Actors for Existing FURY Actors**
